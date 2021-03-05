@@ -1,3 +1,3 @@
 Bienvenido a la wiki de la lamentablet vexia. 
 
-## Instrucciones creación USB live: 
+## 1. Instrucciones creación USB live: 
