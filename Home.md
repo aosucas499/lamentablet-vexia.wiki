@@ -8,4 +8,6 @@ Bienvenido a la wiki de la lamentablet vexia.
 
 [4. Instalar Kernel compatible con drivers en tablet cargador negro de 5v](https://github.com/aosucas499/lamentablet-vexia/wiki/4.-Instalar-Kernel-compatible-con-drivers-en-tablet-cargador-negro-de-5v)
 
+[5. Posible solución en tablet 5v](https://github.com/aosucas499/lamentablet-vexia/wiki/5.-Posible-soluci%C3%B3n-en-tablet-5v)
+
 
