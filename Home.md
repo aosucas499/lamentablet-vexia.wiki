@@ -10,4 +10,5 @@ Bienvenido a la wiki de la lamentablet vexia.
 
 [5. Posible solución en tablet 5v](https://github.com/aosucas499/lamentablet-vexia/wiki/5.-Posible-soluci%C3%B3n-en-tablet-5v)
 
+`[Clonar el sistema para distribuir](https://github.com/aosucas499/lamentablet-vexia/wiki/Clonar-el-sistema-para-distribuir)`
 
