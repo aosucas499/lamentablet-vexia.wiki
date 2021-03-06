@@ -9,6 +9,8 @@
         sudo apt-get install clonezilla -y
         
         sudo umount /dev/mmcblk0p14
+
+        sudo umount /dev/mmcblk0p16
         
         sudo clonezilla
         
