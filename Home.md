@@ -1,6 +1,6 @@
 Bienvenido a la wiki de la lamentablet vexia. 
 
-[Instrucciones de Instalación de MININO #TDE en tablets vexia](ttps://github.com/aosucas499/lamentablet-vexia/wiki/0.-Instrucciones-de-instalaci%C3%B3n-MININO-%23TDE-en-tablets-VEXIA)
+[Instrucciones de Instalación de MININO #TDE en tablets vexia](https://github.com/aosucas499/lamentablet-vexia/wiki/0.-Instrucciones-de-instalaci%C3%B3n-MININO-%23TDE-en-tablets-VEXIA)
 
 Los pasos que se explican a continuación no son para instalar el sistema en las tablets. Es el proceso de desarrollo del proyecto por pasos, por si alguien quiere usarlo y desarrollar o mejorar el resultado final.
 
