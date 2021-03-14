@@ -1,4 +1,4 @@
-### Tengo la primera versión de minino en las tablet vexia y me gustaría actualizar la versión HGR-sigala para que funcione el server y el cliente cuando me conecto al server-hgr de guadalinex edu o al docker [hgr-dre](https://github.com/aosucas499/hgr-dre) instalado en EducaAndOs.
+### Tengo la primera versión de minino en las tablet vexia y me gustaría actualizar la versión HGR-Sigala para que funcione el server y el cliente cuando me conecto al server-hgr de guadalinex edu o al docker [hgr-dre](https://github.com/aosucas499/hgr-dre) instalado en EducaAndOs.
 
 1. Comprueba que tienes conexión a Internet.
 
