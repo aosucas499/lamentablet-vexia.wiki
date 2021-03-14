@@ -8,5 +8,9 @@
 
 4. Desactiva la opción "Instalar HGR-Sigala", esto desinstalará la aplicación antigua.
 
-5. 
+5. Abre de nuevo la aplicación "customize-minino" y activa la opción "Instalar HGR-Sigala", esto instalará la nueva versión añadiendo el HGR-Sigala Server y haciendo el cliente compatible con el server de Guadalinex Edu y el Docker HGR-dre que puedes instalar en educaAndOS.
+
+6. Introduce en la terminal tu contraseña para el usuario, normalmente "usuario", y pulsa "enter".
+
+7. Reinicia el equipo y ya la tendrás instalada y funcional.
 
