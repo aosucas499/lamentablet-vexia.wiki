@@ -4,11 +4,17 @@
 
 2. Abre la aplicación del escritorio llamada "customize-minino". Te aparecerá un aviso de que existe una nueva versión y si desea actualizar, pulse en "Sí".
 
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/update1.png)
+
 3. Introduce en la terminal tu contraseña para el usuario, normalmente "usuario", y pulsa "enter".
 
 4. Desactiva la opción "Instalar HGR-Sigala", esto desinstalará la aplicación antigua.
 
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/update2.png)
+
 5. Abre de nuevo la aplicación "customize-minino" y activa la opción "Instalar HGR-Sigala", esto instalará la nueva versión añadiendo el HGR-Sigala Server y haciendo el cliente compatible con el server de Guadalinex Edu y el Docker HGR-dre que puedes instalar en educaAndOS.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/update3.png)
 
 6. Introduce en la terminal tu contraseña para el usuario, normalmente "usuario", y pulsa "enter".
 
@@ -27,8 +33,3 @@ sudo dpkg -i lamentablet-vexia/guadalinex/cga-brillo/*
 sudo apt-get install -f
 
 3. Reinicia el equipo y ya la tendrás instalada y funcional.
-
-
-
-`
-
