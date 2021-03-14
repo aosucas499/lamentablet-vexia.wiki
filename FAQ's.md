@@ -1,4 +1,4 @@
-### Tengo la primera versión de minino en las tablet vexia y me gustaría actualizar la versión HGR-Sigala para que funcione el server y el cliente cuando me conecto al server-hgr de guadalinex edu o al docker [hgr-dre](https://github.com/aosucas499/hgr-dre) instalado en EducaAndOs.
+### Tengo la primera versión de minino en las tablet vexia y me gustaría actualizar (sin usar la nueva ISO) la versión HGR-Sigala para que funcione el server y el cliente cuando me conecto al server-hgr de guadalinex edu o al docker [hgr-dre](https://github.com/aosucas499/hgr-dre) instalado en EducaAndOs.
 
 1. Comprueba que tienes conexión a Internet.
 
@@ -20,7 +20,7 @@
 
 7. Reinicia el equipo y ya la tendrás instalada y funcional.
 
-### Tengo la primera versión de minino en las tablet vexia y me gustaría instalar la aplicación del control de brillo que se aloja en la barra de tareas.
+### Tengo la primera versión de minino en las tablet vexia y me gustaría instalar la aplicación del control de brillo que se aloja en la barra de tareas (sin usar la nueva ISO).
 
 1. Abre una consola de terminal.
 
