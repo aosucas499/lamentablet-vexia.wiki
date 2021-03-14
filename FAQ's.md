@@ -26,10 +26,12 @@
 
 2. Ejecuta los siguientes comandos.
 
-git clone https://github.com/aosucas499/lamentablet-vexia
+`git clone https://github.com/aosucas499/lamentablet-vexia`
 
-sudo dpkg -i lamentablet-vexia/guadalinex/cga-brillo/*
+`sudo dpkg -i lamentablet-vexia/guadalinex/cga-brillo/*`
 
-sudo apt-get install -f -y
+`sudo apt-get install -f -y`
+
+`sudo rm -r lamentablet-vexia`
 
 3. Reinicia el equipo y ya la tendrás instalada y funcional.
