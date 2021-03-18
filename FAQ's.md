@@ -40,6 +40,8 @@
 
 1. Configura en firefox la dirección del control de presencia como tu página principal.
 
+https://seneca.juntadeandalucia.es/controldepresencia/
+
 2. Abre una terminal y escribe los siguiente comandos, uno por línea.
 
 `wget https://raw.githubusercontent.com/aosucas499/minino-TDE/main/tools/Firefox-latest-sleep30`
