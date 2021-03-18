@@ -35,3 +35,17 @@
 `sudo rm -r lamentablet-vexia`
 
 3. Reinicia el equipo y ya la tendrás instalada y funcional.
+
+### Me gustaría usar el control de presencia de Séneca y lanzar Firefox al inicio y en modo pantalla completa.
+
+1. Configura en firefox la dirección del control de presencia como tu página principal.
+
+2. Abre una terminal y escribe los siguiente comandos, uno por línea.
+
+`wget https://raw.githubusercontent.com/aosucas499/minino-TDE/main/tools/Firefox-latest-sleep30`
+
+`sudo cp Firefox-latest-sleep30 /etc/xdg/autostart/Firefox-latest-sleep30.desktop`
+
+3. Abre la aplicación del escritorio "customize minino" e instala la opción "Inicio de sesión automático" para que no te pida usuario y contraseña al inicio del sistema.
+
+4. Configura las opciones de Ahorro de energía si necesitas que no se apague la pantalla o el tiempo de espera, en el menú de inicio, utilidades de minino y "apagado de pantalla"
