@@ -38,6 +38,14 @@
 
 ### Me gustaría usar el control de presencia de Séneca y lanzar Firefox al inicio y en modo pantalla completa.
 
+Puedes añadir el control de presencia usando customize-minino e instalarlo si tienes la versión de Minino-TDE que autoactualiza customize-minino.
+
+![VirtualBox_minino TDE_29_04_2021_19_14_33](https://user-images.githubusercontent.com/72696244/116592783-acea0e80-a920-11eb-92f4-f0c17c1c270a.png)
+
+También sería recomendable instalar las opciones "Inicio de sesión automático" para que no pida usuario y contraseña al iniciar y "apagado automático" para que el dispositivo se apague al final de la jornada laboral. 
+
+Si tu versión de Minino-TDE no autoactualiza customize-minino, es decir, no te salen las opciones anteriores, sigue las siguientes instrucciones:
+
 1. Configura en firefox la dirección del control de presencia como tu página principal.
 
 https://seneca.juntadeandalucia.es/controldepresencia/
