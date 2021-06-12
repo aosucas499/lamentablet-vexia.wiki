@@ -22,7 +22,7 @@
 
 
 # Usar el control de presencia de Séneca 
-### y lanzar Firefox al inicio y en modo pantalla completa.
+### lanzando Firefox al inicio y en modo pantalla completa.
 
 Puedes añadir el control de presencia usando customize-minino e instalarlo si tienes la versión de Minino-TDE que autoactualiza customize-minino.
 
