@@ -1,24 +1,23 @@
-### Tengo la primera versión de minino en las tablet vexia y me gustaría actualizar (sin usar la nueva ISO) la versión HGR-Sigala para que funcione el server y el cliente cuando me conecto al server-hgr de guadalinex edu o al docker [hgr-dre](https://github.com/aosucas499/hgr-dre) instalado en EducaAndOs.
+### Actualizar de una versión anterior a la versión Minino TDE Rolling (autoactualizable en el tiempo) 
 
-1. Comprueba que tienes conexión a Internet.
+1. Abrir una terminal y ejecutar el siguiente código, uno por línea:
 
-2. Abre la aplicación del escritorio llamada "customize-minino". Te aparecerá un aviso de que existe una nueva versión y si desea actualizar, pulse en "Sí".
+`git clone https://github.com/aosucas499/lamentablet-vexia
 
-![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/update1.png)
+`cd lamentablet-vexia`
 
-3. Introduce en la terminal tu contraseña para el usuario, normalmente "usuario", y pulsa "enter".
+`./updateToRolling.sh`
 
-4. Desactiva la opción "Instalar HGR-Sigala", esto desinstalará la aplicación antigua.
+![](https://user-images.githubusercontent.com/72696244/119392112-96409880-bccf-11eb-985c-840f87d89231.png)
 
-![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/update2.png)
+2. Nos pedirá la contraseña del usuario que estamos utilizando, la introduciremos y pulsaremos la tecla "Enter".
 
-5. Abre de nuevo la aplicación "customize-minino" y activa la opción "Instalar HGR-Sigala", esto instalará la nueva versión añadiendo el HGR-Sigala Server y haciendo el cliente compatible con el server de Guadalinex Edu y el Docker HGR-dre que puedes instalar en educaAndOS.
 
-![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/update3.png)
 
-6. Introduce en la terminal tu contraseña para el usuario, normalmente "usuario", y pulsa "enter".
+3. Nos preguntará si queremos actualizar a la nueva versión. Pulsaremos en "Sí".
 
-7. Reinicia el equipo y ya la tendrás instalada y funcional.
+
+4. Por último, nos avisará de que el equipo se va a reiniciar, dejamos que lo haga y a continuación iniciará el sistema totalmente actualizado a la versión "rolling".
 
 ### Tengo la primera versión de minino en las tablet vexia y me gustaría instalar la aplicación del control de brillo que se aloja en la barra de tareas (sin usar la nueva ISO).
 
