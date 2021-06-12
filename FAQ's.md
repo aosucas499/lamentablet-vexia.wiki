@@ -30,21 +30,6 @@ Puedes añadir el control de presencia usando customize-minino e instalarlo si t
 
 También sería recomendable instalar las opciones "Inicio de sesión automático" para que no pida usuario y contraseña al iniciar y "apagado automático" para que el dispositivo se apague al final de la jornada laboral. 
 
-Si tu versión de Minino-TDE no autoactualiza customize-minino, es decir, no te salen las opciones anteriores, sigue las siguientes instrucciones:
-
-1. Configura en firefox la dirección del control de presencia como tu página principal.
-
-https://seneca.juntadeandalucia.es/controldepresencia/
-
-2. Abre una terminal y escribe los siguiente comandos, uno por línea.
-
-`wget https://raw.githubusercontent.com/aosucas499/minino-TDE/main/tools/Firefox-latest-sleep30`
-
-`sudo cp Firefox-latest-sleep30 /etc/xdg/autostart/Firefox-latest-sleep30.desktop`
-
-3. Abre la aplicación del escritorio "customize minino" e instala la opción "Inicio de sesión automático" para que no te pida usuario y contraseña al inicio del sistema.
-
-4. Configura las opciones de Ahorro de energía si necesitas que no se apague la pantalla o el tiempo de espera, en el menú de inicio, utilidades de minino y "apagado de pantalla"
 
 # Recuperar panel inferior
 
