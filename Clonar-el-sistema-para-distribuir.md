@@ -1,6 +1,6 @@
  ## Creación usb-live clonezilla soporte UEFI
 
-1. Arrancamos con el usb-live de minino del punto anterior "Instrucciones creación USB live" y arrancamos como para una instalación pero sin instalar.
+1. Arrancamos con el usb-live de minino del punto anterior ["Instrucciones creación USB live"](https://github.com/aosucas499/lamentablet-vexia/wiki/1.-Instrucciones-creaci%C3%B3n-USB-live) y arrancamos como para una instalación pero sin instalar.
 
 2. Necesitamos tener internet con un cable usb y el teléfono móvil creando un punto de acceso. Al tener conexión introducimos:
 
