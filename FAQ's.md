@@ -19,21 +19,6 @@
 
 4. Por último, nos avisará de que el equipo se va a reiniciar, dejamos que lo haga y a continuación iniciará el sistema totalmente actualizado a la versión "rolling".
 
-### Tengo la primera versión de minino en las tablet vexia y me gustaría instalar la aplicación del control de brillo que se aloja en la barra de tareas (sin usar la nueva ISO).
-
-1. Abre una consola de terminal.
-
-2. Ejecuta los siguientes comandos.
-
-`git clone https://github.com/aosucas499/lamentablet-vexia`
-
-`sudo dpkg -i lamentablet-vexia/guadalinex/cga-brillo/*`
-
-`sudo apt-get install -f -y`
-
-`sudo rm -r lamentablet-vexia`
-
-3. Reinicia el equipo y ya la tendrás instalada y funcional.
 
 ### Me gustaría usar el control de presencia de Séneca y lanzar Firefox al inicio y en modo pantalla completa.
 
