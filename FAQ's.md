@@ -1,4 +1,5 @@
-### Actualizar de una versión anterior a la versión Minino TDE Rolling (autoactualizable en el tiempo) con control de brillo y táctil reparado.
+# Actualizar de una versión anterior 
+### a la versión Minino TDE Rolling (autoactualizable en el tiempo) con control de brillo y táctil reparado.
 
 1. Abrir una terminal y ejecutar el siguiente código, uno por línea:
 
@@ -20,7 +21,8 @@
 4. Por último, nos avisará de que el equipo se va a reiniciar, dejamos que lo haga y a continuación iniciará el sistema totalmente actualizado a la versión "rolling".
 
 
-### Me gustaría usar el control de presencia de Séneca y lanzar Firefox al inicio y en modo pantalla completa.
+# Usar el control de presencia de Séneca 
+### y lanzar Firefox al inicio y en modo pantalla completa.
 
 Puedes añadir el control de presencia usando customize-minino e instalarlo si tienes la versión de Minino-TDE que autoactualiza customize-minino.
 
@@ -43,3 +45,25 @@ https://seneca.juntadeandalucia.es/controldepresencia/
 3. Abre la aplicación del escritorio "customize minino" e instala la opción "Inicio de sesión automático" para que no te pida usuario y contraseña al inicio del sistema.
 
 4. Configura las opciones de Ahorro de energía si necesitas que no se apague la pantalla o el tiempo de espera, en el menú de inicio, utilidades de minino y "apagado de pantalla"
+
+# Recuperar panel inferior
+
+Si por error eliminas el panel inferior de Minino en el que, entre otros, se muestra el botón de menú, el de apagado y la hora, siempre puedes recuperarlo:
+
+![](https://i.imgur.com/hBekTYS.png)
+
+
+
+1. Abriendo una terminal (deberás pulsar simultáneamente `CTRL+ALT+F2`) 
+1. Escribiendo el comando `minino-restore-defaults`
+1. y pulsando Enter (o retorno de carro)
+
+![](https://user-images.githubusercontent.com/604744/109041935-e0fe4480-76cf-11eb-8b80-e0870cad3d3c.png)
+
+Pulsa el botón "Restaurar" y sigue las indicaciones que te aparecerán en pantalla.
+
+Para que los cambios surtan efecto, deberás cerrar sesión y volver a entrar por lo que escribe (en la misma terminal que tienes abierta) un `lxde-logout`
+
+![](https://user-images.githubusercontent.com/604744/109042085-1145e300-76d0-11eb-92a2-16a344b86145.png)
+
+Cuando vuelvas a entrar, tendrás tu panel inferior en su sitio 👍🏻 
