@@ -1,4 +1,4 @@
-### Actualizar de una versión anterior a la versión Minino TDE Rolling (autoactualizable en el tiempo) 
+### Actualizar de una versión anterior a la versión Minino TDE Rolling (autoactualizable en el tiempo) con control de brillo y táctil reparado.
 
 1. Abrir una terminal y ejecutar el siguiente código, uno por línea:
 
