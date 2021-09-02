@@ -1,7 +1,7 @@
 # INSTALACIÓN
 
 
-[Instrucciones de Instalación de MININO #TDE en tablets vexia](https://github.com/aosucas499/lamentablet-vexia/wiki/0.-Instrucciones-de-instalaci%C3%B3n-MININO-%23TDE-en-tablets-VEXIA)
+[0. Instrucciones de Instalación de MININO #TDE en tablets vexia](https://github.com/aosucas499/lamentablet-vexia/wiki/0.-Instrucciones-de-instalaci%C3%B3n-MININO-%23TDE-en-tablets-VEXIA)
 
 # Desarrollo-investigación
 
@@ -23,4 +23,6 @@ Los pasos que se explican a continuación no son para instalar el sistema en las
 
 
 [Clonar el sistema para distribuir](https://github.com/aosucas499/lamentablet-vexia/wiki/Clonar-el-sistema-para-distribuir)`
+
+[###Estado del proyecto y desarrollo](https://github.com/aosucas499/lamentablet-vexia/wiki/Estado-proyecto)
 
