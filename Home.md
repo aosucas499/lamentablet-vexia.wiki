@@ -24,5 +24,5 @@ Los pasos que se explican a continuación no son para instalar el sistema en las
 
 [Clonar el sistema para distribuir](https://github.com/aosucas499/lamentablet-vexia/wiki/Clonar-el-sistema-para-distribuir)`
 
-[###Estado del proyecto y desarrollo](https://github.com/aosucas499/lamentablet-vexia/wiki/Estado-proyecto)
+[Estado del proyecto y desarrollo](https://github.com/aosucas499/lamentablet-vexia/wiki/Estado-proyecto)
 
