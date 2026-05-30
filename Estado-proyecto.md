@@ -40,7 +40,7 @@ Audio: NO (instalado driver y configuraciones, pero no se escucha sonido)
 
 Indicador Batería: OK
  
-Táctil: NO
+Táctil: OK. Ya incluido el driver funcional. Lo autoinstala minimo-update.
  
 Cámara WEB: NO
  
