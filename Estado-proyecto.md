@@ -84,7 +84,7 @@ WIFI: NO
 
 Indicador Batería: OK
 
-Audio: NO
+Audio: OK
  
 Táctil: OK
  
